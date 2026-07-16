@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "fields": {
+      "embedding": {
+        "type": "knnVector",
+        "dimensions": 768,
+        "similarity": "cosine"
+      },
+      "title": { "type": "string" },
+      "content": { "type": "string" },
+      "category": { "type": "string" },
+      "tags": { "type": "string" }
+    }
+  }
+}
